@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "echo skip",
+  "buildCommand": "mkdir -p public && echo ok > public/.keep",
+  "outputDirectory": "public",
+  "rewrites": [
+    { "source": "/", "destination": "https://zarhal-studio.lovable.app/" },
+    { "source": "/:path*", "destination": "https://zarhal-studio.lovable.app/:path*" }
+  ]
+}
